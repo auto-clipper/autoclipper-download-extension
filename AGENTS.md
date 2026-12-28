@@ -2,7 +2,7 @@
 
 ## Extension UI and Instagram
 
-The popup, panel and inline controls use the landing page’s dark palette and bundled Blauer Nue. `public/brand/wordmark.svg` comes from the landing page’s `BrandLogo.tsx`. Regenerate the toolbar icons via `npm run icons` after changing the mark in `scripts/`.
+The popup, panel and inline controls use the landing page’s dark palette and bundled Blauer Nue. `public/brand/wordmark.svg` comes from the landing page’s `BrandLogo.tsx`. Regenerate the toolbar icons via `npm run icons` after changing the mark in `scripts/`. The two font files are copies of the landing page's `public/fonts`, where the middle dot (`·`) is centred; `tests/brandFont.test.ts` checks it.
 
 The toolbar popup asks the content script to restore a dismissed panel before rendering its controls. The eye icon hides the floating button per platform in `fabPrefs`. Closing the panel with **×** dismisses it for that page.
 
